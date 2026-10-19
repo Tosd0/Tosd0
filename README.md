@@ -1,17 +1,17 @@
 ## 你好 👋 Hi there! こんにちは ☺️
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.12%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.52%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 2,352 Contributions in the Year 2026
+> 🏆 2,427 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 55 Public Repositories 
+> 📜 56 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
@@ -19,60 +19,61 @@
 
 ```text
 💬 Programming Languages: 
-Other                    18 hrs 23 mins      ████████████░░░░░░░░░░░░░   48.64 % 
-Python                   10 hrs 50 mins      ███████░░░░░░░░░░░░░░░░░░   28.69 % 
-TypeScript               3 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.99 % 
-Markdown                 2 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
-Java                     43 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Other                    45 hrs 39 mins      █████████████░░░░░░░░░░░░   51.56 % 
+Python                   31 hrs 39 mins      █████████░░░░░░░░░░░░░░░░   35.74 % 
+Markdown                 5 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+Java                     1 hr 21 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+TypeScript               1 hr 14 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
 
 🔥 Editors: 
-Codex Vscode             22 hrs 42 mins      ███████████████░░░░░░░░░░   60.06 % 
-Chrome                   12 hrs 2 mins       ████████░░░░░░░░░░░░░░░░░   31.87 % 
-Claude Code              1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
-IntelliJ IDEA            33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
-Ghostty                  31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+Chrome                   31 hrs 23 mins      █████████░░░░░░░░░░░░░░░░   35.45 % 
+Codex Vscode             25 hrs 27 mins      ███████░░░░░░░░░░░░░░░░░░   28.74 % 
+Opencode Cli             23 hrs 12 mins      ███████░░░░░░░░░░░░░░░░░░   26.20 % 
+Claude Code              4 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+Ghostty                  2 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
 
 💻 Operating System: 
-Mac                      37 hrs 48 mins      █████████████████████████   100.00 % 
+Mac                      88 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 35 mins (65.04%)
+⏱ AI Coding Time: 54 hrs 10 mins (61.17%)
 
-✍️ 6,924 lines written by AI, 132 lines written by hand (98.13% AI-written)
+✍️ 32,205 lines written by AI, 79 lines written by hand (99.76% AI-written)
 
-🔤 17,137,615 Input Tokens, 2,579,255 Output Tokens
+🔤 71,540,700 Input Tokens, 5,451,581 Output Tokens
 
-💵 $881.48 Estimated AI Cost This Week
+💵 $934.20 Estimated AI Cost This Week
 
-🧠 73 AI Sessions, 287 AI Prompts
+🧠 109 AI Sessions, 266 AI Prompts
 
-GPT                      7,157 lines         █████████████████░░░░░░░░   68.28 % 
-Fable                    2,030 lines         █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
-Opus                     1,187 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
-Codex-Vscode             108 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
+Gemini                   27,097 lines        ████████████████████░░░░░   81.64 % 
+GPT                      4,106 lines         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Opus                     1,861 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+Codex-Vscode             126 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.13% of written lines came from AI
-📚 Verbose Prompter — average 6,770 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 1.88% of changed lines were hand-edited
+🤖 AI-Driven — 99.76% of written lines came from AI
+📚 Verbose Prompter — average 1,522 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.27% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               18 repos            ███████░░░░░░░░░░░░░░░░░░   28.12 % 
-Python                   18 repos            ███████░░░░░░░░░░░░░░░░░░   28.12 % 
-TypeScript               9 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
-Java                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
-Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+JavaScript               18 repos            ███████░░░░░░░░░░░░░░░░░░   27.69 % 
+Python                   18 repos            ███████░░░░░░░░░░░░░░░░░░   27.69 % 
+TypeScript               9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+Java                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
 ```
 
 
 
 
- Last Updated on 12/10/2026 03:38:24 UTC
+ Last Updated on 19/10/2026 02:48:14 UTC
 <!--END_SECTION:waka-->
