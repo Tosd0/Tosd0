@@ -1,13 +1,13 @@
 ## 你好 👋 Hi there! こんにちは ☺️
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-29.00%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-36.44%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 3,170 Contributions in the Year 2026
+> 🏆 3,374 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -19,60 +19,61 @@
 
 ```text
 💬 Programming Languages: 
-Other                    33 hrs 31 mins      █████████████░░░░░░░░░░░░   52.68 % 
-Markdown                 12 hrs 53 mins      █████░░░░░░░░░░░░░░░░░░░░   20.27 % 
-TypeScript               10 hrs 35 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
-JavaScript               1 hr 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
-Python                   1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
+Other                    38 hrs 8 mins       ███████████░░░░░░░░░░░░░░   45.64 % 
+TypeScript               19 hrs 1 min        ██████░░░░░░░░░░░░░░░░░░░   22.77 % 
+Markdown                 16 hrs 32 mins      █████░░░░░░░░░░░░░░░░░░░░   19.79 % 
+Java                     3 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+Text                     1 hr 20 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 
 🔥 Editors: 
-Claude Code              27 hrs 4 mins       ███████████░░░░░░░░░░░░░░   42.56 % 
-Chrome                   23 hrs 17 mins      █████████░░░░░░░░░░░░░░░░   36.60 % 
-Antigravity Desktop      7 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
-Ghostty                  4 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
-IntelliJ IDEA            36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+Claude Code              38 hrs 46 mins      ████████████░░░░░░░░░░░░░   46.39 % 
+Chrome                   22 hrs 59 mins      ███████░░░░░░░░░░░░░░░░░░   27.51 % 
+Ghostty                  11 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
+Antigravity Desktop      7 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+IntelliJ IDEA            2 hrs 57 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
 
 💻 Operating System: 
-Mac                      63 hrs 37 mins      █████████████████████████   100.00 % 
+Mac                      83 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 36 hrs 29 mins (57.36%)
+⏱ AI Coding Time: 50 hrs 6 mins (59.96%)
 
-✍️ 23,530 lines written by AI, 75 lines written by hand (99.68% AI-written)
+✍️ 66,834 lines written by AI, 408 lines written by hand (99.39% AI-written)
 
-🔤 31,772,587 Input Tokens, 5,934,949 Output Tokens
+🔤 61,301,291 Input Tokens, 11,925,028 Output Tokens
 
-💵 $720.34 Estimated AI Cost This Week
+💵 $1385.21 Estimated AI Cost This Week
 
-🧠 143 AI Sessions, 519 AI Prompts
+🧠 120 AI Sessions, 832 AI Prompts
 
-Opus                     20,280 lines        █████████████████████░░░░   82.29 % 
-Fable                    4,364 lines         ████░░░░░░░░░░░░░░░░░░░░░   17.71 % 
+Opus                     56,200 lines        ████████████████████░░░░░   80.57 % 
+Fable                    13,129 lines        █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
+Sonnet                   268 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+Haiku                    154 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.68% of written lines came from AI
-📚 Verbose Prompter — average 2,144 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.32% of changed lines were hand-edited
+🤖 AI-Driven — 99.39% of written lines came from AI
+📚 Verbose Prompter — average 1,903 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.63% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               20 repos            ███████░░░░░░░░░░░░░░░░░░   29.85 % 
-Python                   18 repos            ███████░░░░░░░░░░░░░░░░░░   26.87 % 
-TypeScript               9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
-Java                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+JavaScript               20 repos            ███████░░░░░░░░░░░░░░░░░░   28.99 % 
+Python                   18 repos            ███████░░░░░░░░░░░░░░░░░░   26.09 % 
+TypeScript               10 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
+Java                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+Swift                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 ```
 
 
 
 
- Last Updated on 30/11/2026 05:39:22 UTC
+ Last Updated on 07/12/2026 05:39:42 UTC
 <!--END_SECTION:waka-->
